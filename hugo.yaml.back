@@ -1,6 +1,6 @@
-baseURL: https://example.docsy.dev
-title: Goldydocs
-
+baseURL: https://pages.git.i.mercedes-benz.com/quality/AVR-releaser/
+title: AVR - Release Management
+languageCode: en-EN
 # cSpell:ignore goldmark github hugo readingtime docsy subdir lastmod pygments linenos catmullrom norsk gu
 
 # Language settings
@@ -46,28 +46,9 @@ imaging:
 languages:
   en:
     languageName: English
-    title: Goldydocs
+    title: AVR - Release Management
     params:
-      description: A Docsy example site
-  # cSpell:disable
-  'no':
-    languageName: Norsk
-    contentDir: content/no
-    title: Gulldoks
-    params:
-      description: Docsy er operativsystem for skyen
-      time_format_default: 02.01.2006
-      time_format_blog: 02.01.2006
-  fa:
-    languageDirection: rtl
-    languageName: 'فارسی (Persian)'
-    contentDir: content/fa
-    title: 'اسناد گلدی'
-    params:
-      description: 'یک نمونه برای پوسته داکسی'
-      time_format_default: 2006.01.02
-      time_format_blog: 2006.01.02
-  # cSpell:enable
+      description: Advanced Vendor Recovery - Release Management Documentation
 
 markup:
   goldmark:
@@ -99,7 +80,7 @@ params:
     # set taxonomyPageHeader = [] to hide taxonomies on the page headers
     taxonomyPageHeader: [tags, categories]
 
-  privacy_policy: https://policies.google.com/privacy
+  privacy_policy:
 
   # First one is picked as the Twitter card image if not set on page.
   # images: [images/project-illustration.png]
@@ -120,13 +101,13 @@ params:
 
   # A link to latest version of the docs. Used in the "version-banner" partial to
   # point people to the main doc site.
-  url_latest_version: https://example.com
+  url_latest_version:
 
   # Repository configuration (URLs for in-page links to opening issues and suggesting changes)
-  github_repo: https://github.com/google/docsy-example
+  github_repo: https://git.i.mercedes-benz.com/quality/AVR-releaser
 
   # An optional link to a related project repo. For example, the sibling repository where your product code lives.
-  github_project_repo: https://github.com/google/docsy
+  github_project_repo: https://git.i.mercedes-benz.com/quality/AVR-releaser
 
   # Specify a value here if your content directory is not in your repo's root directory
   # github_subdir: ""
@@ -224,4 +205,6 @@ module:
     min: 0.146.0
   imports:
     - path: github.com/google/docsy
+      disable: false
+    - path: github.com/google/docsy/dependencies
       disable: false
