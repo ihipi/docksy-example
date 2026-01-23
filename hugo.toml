@@ -1,0 +1,92 @@
+baseURL = 'https://pages.git.i.mercedes-benz.com/quality/AVR-releaser/'
+languageCode = 'en-us'
+title = 'AVR - Release Management'
+
+# Docsy theme configuration
+[module]
+  [module.hugoVersion]
+    extended = true
+    min = "0.110.0"
+  [[module.imports]]
+    path = "github.com/google/docsy"
+    disable = false
+  [[module.imports]]
+    path = "github.com/google/docsy/dependencies"
+    disable = false
+
+# Language settings
+contentDir = "content/en"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+enableMissingTranslationPlaceholders = true
+enableRobotsTXT = true
+enableGitInfo = true
+
+# Syntax highlighting
+pygmentsCodeFences = true
+pygmentsUseClasses = false
+pygmentsUseClassic = false
+pygmentsStyle = "tango"
+
+# Markup configuration
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    style = "tango"
+
+# Configure taxonomies
+[taxonomies]
+tag = "tags"
+category = "categories"
+
+# Docsy menu configuration
+[params]
+  copyright = "IHO Quality Team - Mercedes-Benz"
+  privacy_policy = ""
+
+  # Repository configuration
+  github_repo = "https://git.i.mercedes-benz.com/quality/AVR-releaser"
+  github_project_repo = "https://git.i.mercedes-benz.com/quality/AVR-releaser"
+  github_url = "https://git.i.mercedes-benz.com/quality/AVR-releaser"
+
+  # Version info
+  version_menu = "Releases"
+  version = "1.0"
+
+  # UI configuration
+  [params.ui]
+    sidebar_menu_compact = false
+    breadcrumb_disable = false
+    sidebar_search_disable = false
+    navbar_logo = true
+    footer_about_enable = true
+
+  [params.ui.feedback]
+    enable = false
+
+  [params.ui.readingtime]
+    enable = true
+
+  # Links
+  [[params.links.user]]
+    name = "Email"
+    url = "mailto:iho-quality@mercedes-benz.com"
+    icon = "fa fa-envelope"
+    desc = "Contact us"
+
+# Main menu
+[[menu.main]]
+  name = "Release Notes"
+  weight = 10
+  url = "/docs/"
+
+[[menu.main]]
+  name = "About"
+  weight = 20
+  url = "/about/"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
